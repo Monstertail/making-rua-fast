@@ -1,5 +1,10 @@
 # Robot-use agents in real time
 
+> **Research fork · [When does pipelining hurt robot-use agents?](queue_eval/README.md)**
+> This branch adds a simulation benchmark for stale observations and deadline misses. It separates
+> when the model plans an action from when the harness verifies its target.
+> [Results](queue_eval/README.md#results) · [Reproduce](queue_eval/README.md#reproduce) · [中文](queue_eval/README.zh-CN.md)
+
 This is the code behind [Getting Robot-Use Agents to Run in Real Time](https://haoailab.com/blogs/realtime-rua/): a
 coding agent (Codex) that drives a bimanual YAM cell by writing Python against a small robot API, and keeps the robot
 moving while the model thinks about its next step (pipelining).
