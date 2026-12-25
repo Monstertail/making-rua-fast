@@ -1,0 +1,9 @@
+# Tested on arm64 macOS, Python 3.13.1. No hardware or NVIDIA drivers.
+mujoco==3.17.0
+numpy==2.5.5
+scipy==1.18.1
+ruckig==0.19.4
+pillow==13.0.0
+threadpoolctl==3.8.0
+pytest==9.2.0
+matplotlib==3.11.2
